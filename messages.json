@@ -1,0 +1,44 @@
+{
+  "": {
+    "my-session-id": {
+      "messages": [
+        {
+          "type": "human",
+          "data": {
+            "content": "what is 1+1?",
+            "additional_kwargs": {},
+            "response_metadata": {}
+          }
+        },
+        {
+          "type": "ai",
+          "data": {
+            "content": "1+1 equals 2.",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "additional_kwargs": {},
+            "response_metadata": {}
+          }
+        },
+        {
+          "type": "human",
+          "data": {
+            "content": "and 3 more?",
+            "additional_kwargs": {},
+            "response_metadata": {}
+          }
+        },
+        {
+          "type": "ai",
+          "data": {
+            "content": "Adding 3 more to 2 would equal 5.",
+            "tool_calls": [],
+            "invalid_tool_calls": [],
+            "additional_kwargs": {},
+            "response_metadata": {}
+          }
+        }
+      ]
+    }
+  }
+}
